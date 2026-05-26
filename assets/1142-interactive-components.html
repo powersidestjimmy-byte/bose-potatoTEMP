@@ -1,0 +1,421 @@
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     1142 LABS — INTERACTIVE VISUAL COMPONENTS
+     Reusable components with animations and effects
+     ═══════════════════════════════════════════════════════════════════════════ -->
+
+<!-- NEON BUTTON COMPONENT -->
+<template id="neon-button-template">
+  <button class="btn-neon" data-component="neon-button">
+    <span class="btn-text"></span>
+  </button>
+</template>
+
+<!-- GLOWING CARD COMPONENT -->
+<template id="glowing-card-template">
+  <div class="card scroll-fade-in" data-component="glowing-card">
+    <div class="card-header">
+      <img class="card-icon" src="" alt="">
+      <h3 class="card-title"></h3>
+    </div>
+    <div class="card-content">
+      <p class="card-description"></p>
+    </div>
+    <div class="card-footer">
+      <a href="#" class="card-link">Learn More →</a>
+    </div>
+  </div>
+</template>
+
+<!-- ANIMATED ICON COMPONENT -->
+<template id="animated-icon-template">
+  <div class="animated-icon" data-component="animated-icon">
+    <img src="" alt="" class="icon-image">
+  </div>
+</template>
+
+<!-- NEON DIVIDER COMPONENT -->
+<template id="neon-divider-template">
+  <div class="divider-neon" data-component="neon-divider"></div>
+</template>
+
+<!-- GLITCH TEXT COMPONENT -->
+<template id="glitch-text-template">
+  <span class="text-glitch" data-component="glitch-text"></span>
+</template>
+
+<!-- NEON TEXT COMPONENT -->
+<template id="neon-text-template">
+  <span class="text-neon" data-component="neon-text"></span>
+</template>
+
+<!-- CORNER ACCENT COMPONENT -->
+<template id="corner-accent-template">
+  <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663641432642/bqF5gz5pfyfmLF5PmyQ333/1142-corner-accent-CAgCSPABMA7DxG47rNryjB.webp" 
+       alt="corner accent" 
+       class="corner-accent" 
+       data-component="corner-accent">
+</template>
+
+<!-- HERO SECTION COMPONENT -->
+<template id="hero-section-template">
+  <section class="hero-section" data-component="hero-section">
+    <div class="hero-content">
+      <h1 class="hero-title"></h1>
+      <p class="hero-subtitle"></p>
+      <div class="hero-cta">
+        <button class="btn-neon">Explore</button>
+        <button class="btn-neon">Learn More</button>
+      </div>
+    </div>
+    <div class="hero-background" data-parallax="0.5"></div>
+  </section>
+</template>
+
+<!-- RESEARCH GRID COMPONENT -->
+<template id="research-grid-template">
+  <section class="section-research" data-component="research-grid">
+    <div class="section-content">
+      <h2 class="section-title text-neon">The Brain</h2>
+      <div class="divider-neon"></div>
+      <div class="research-grid">
+        <!-- Cards will be inserted here -->
+      </div>
+    </div>
+  </section>
+</template>
+
+<!-- RITUAL TIMELINE COMPONENT -->
+<template id="ritual-timeline-template">
+  <section class="section-ritual" data-component="ritual-timeline">
+    <div class="section-content">
+      <h2 class="section-title text-neon-magenta">The Ritual</h2>
+      <div class="divider-neon"></div>
+      <div class="timeline-container">
+        <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663641432642/bqF5gz5pfyfmLF5PmyQ333/1142-ritual-timeline-6LtABVis2ZCfnExEMT4pF9.webp" 
+             alt="12-hour emergence cycle" 
+             class="timeline-image scroll-fade-in">
+      </div>
+    </div>
+  </section>
+</template>
+
+<!-- CALCULATOR INTERFACE COMPONENT -->
+<template id="calculator-interface-template">
+  <section class="section-calculators" data-component="calculator-interface">
+    <div class="section-content">
+      <h2 class="section-title text-neon">The Engine</h2>
+      <div class="divider-neon"></div>
+      <div class="calculator-grid">
+        <!-- Calculator cards will be inserted here -->
+      </div>
+    </div>
+  </section>
+</template>
+
+<!-- POSTER GALLERY COMPONENT -->
+<template id="poster-gallery-template">
+  <section class="section-posters" data-component="poster-gallery">
+    <div class="section-content">
+      <h2 class="section-title text-neon">The Archive</h2>
+      <div class="divider-neon"></div>
+      <div class="poster-gallery">
+        <!-- Poster images will be inserted here -->
+      </div>
+    </div>
+  </section>
+</template>
+
+<!-- STAT COUNTER COMPONENT -->
+<template id="stat-counter-template">
+  <div class="stat-counter scroll-fade-in" data-component="stat-counter">
+    <div class="stat-number text-neon" data-target="0">0</div>
+    <div class="stat-label"></div>
+  </div>
+</template>
+
+<!-- FEATURE HIGHLIGHT COMPONENT -->
+<template id="feature-highlight-template">
+  <div class="feature-highlight scroll-slide-left" data-component="feature-highlight">
+    <div class="feature-icon">
+      <img src="" alt="">
+    </div>
+    <div class="feature-content">
+      <h3 class="feature-title text-neon"></h3>
+      <p class="feature-description"></p>
+    </div>
+  </div>
+</template>
+
+<!-- NAVIGATION MENU COMPONENT -->
+<template id="navigation-menu-template">
+  <nav class="navigation-menu" data-component="navigation-menu">
+    <div class="nav-logo">
+      <span class="text-neon">1142</span>
+      <span class="text-neon-magenta">LABS</span>
+    </div>
+    <ul class="nav-links">
+      <!-- Navigation links will be inserted here -->
+    </ul>
+    <div class="nav-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+</template>
+
+<!-- FOOTER COMPONENT -->
+<template id="footer-template">
+  <footer class="footer" data-component="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4 class="text-neon">1142 Labs</h4>
+        <p>Scientific Fate Decoded</p>
+      </div>
+      <div class="footer-section">
+        <h4 class="text-neon">Quick Links</h4>
+        <ul class="footer-links">
+          <!-- Links will be inserted here -->
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4 class="text-neon">Connect</h4>
+        <div class="social-links">
+          <!-- Social links will be inserted here -->
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 1142 Labs. All rights reserved.</p>
+      <p class="text-glitch">Scientific Fate Decoded ∞</p>
+    </div>
+  </footer>
+</template>
+
+<!-- MODAL COMPONENT -->
+<template id="modal-template">
+  <div class="modal" data-component="modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      <div class="modal-header">
+        <h2 class="modal-title text-neon"></h2>
+      </div>
+      <div class="modal-body">
+        <!-- Content will be inserted here -->
+      </div>
+      <div class="modal-footer">
+        <button class="btn-neon modal-action">Confirm</button>
+        <button class="btn-neon modal-cancel">Cancel</button>
+      </div>
+    </div>
+  </div>
+</template>
+
+<!-- LOADING SPINNER COMPONENT -->
+<template id="loading-spinner-template">
+  <div class="loading-spinner" data-component="loading-spinner">
+    <div class="spinner-ring"></div>
+    <div class="spinner-text text-neon">Loading...</div>
+  </div>
+</template>
+
+<!-- NOTIFICATION COMPONENT -->
+<template id="notification-template">
+  <div class="notification" data-component="notification">
+    <div class="notification-icon"></div>
+    <div class="notification-content">
+      <h4 class="notification-title"></h4>
+      <p class="notification-message"></p>
+    </div>
+    <button class="notification-close">&times;</button>
+  </div>
+</template>
+
+<!-- TOOLTIP COMPONENT -->
+<template id="tooltip-template">
+  <div class="tooltip" data-component="tooltip">
+    <div class="tooltip-content"></div>
+    <div class="tooltip-arrow"></div>
+  </div>
+</template>
+
+<!-- PROGRESS BAR COMPONENT -->
+<template id="progress-bar-template">
+  <div class="progress-bar" data-component="progress-bar">
+    <div class="progress-fill" style="width: 0%"></div>
+    <span class="progress-text">0%</span>
+  </div>
+</template>
+
+<!-- TABS COMPONENT -->
+<template id="tabs-template">
+  <div class="tabs-container" data-component="tabs">
+    <div class="tabs-header">
+      <!-- Tab buttons will be inserted here -->
+    </div>
+    <div class="tabs-content">
+      <!-- Tab content will be inserted here -->
+    </div>
+  </div>
+</template>
+
+<!-- ACCORDION COMPONENT -->
+<template id="accordion-template">
+  <div class="accordion" data-component="accordion">
+    <!-- Accordion items will be inserted here -->
+  </div>
+</template>
+
+<!-- CAROUSEL COMPONENT -->
+<template id="carousel-template">
+  <div class="carousel" data-component="carousel">
+    <div class="carousel-container">
+      <!-- Carousel items will be inserted here -->
+    </div>
+    <button class="carousel-prev">←</button>
+    <button class="carousel-next">→</button>
+    <div class="carousel-dots">
+      <!-- Dots will be inserted here -->
+    </div>
+  </div>
+</template>
+
+<!-- STYLES FOR COMPONENTS -->
+<style>
+  /* Component-specific styles */
+  
+  .animated-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid #00ffff;
+    background: rgba(0, 255, 255, 0.05);
+  }
+  
+  .card-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+  }
+  
+  .card-icon {
+    width: 50px;
+    height: 50px;
+    filter: drop-shadow(0 0 10px #00ffff);
+  }
+  
+  .modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1000;
+  }
+  
+  .modal.active {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .modal-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(5px);
+  }
+  
+  .modal-content {
+    position: relative;
+    background: linear-gradient(135deg, #0a0e27 0%, #1a0033 100%);
+    border: 2px solid #00ffff;
+    border-radius: 10px;
+    padding: 30px;
+    max-width: 500px;
+    width: 90%;
+    box-shadow: 0 0 30px #00ffff;
+  }
+  
+  .loading-spinner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .spinner-ring {
+    width: 50px;
+    height: 50px;
+    border: 3px solid rgba(0, 255, 255, 0.3);
+    border-top-color: #00ffff;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+  }
+  
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
+  
+  .notification {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 20px;
+    background: linear-gradient(135deg, #0a0e27 0%, #1a0033 100%);
+    border: 2px solid #00ffff;
+    border-radius: 8px;
+    box-shadow: 0 0 20px #00ffff;
+    animation: slideIn 0.3s ease-out;
+  }
+  
+  @keyframes slideIn {
+    from {
+      transform: translateX(100%);
+      opacity: 0;
+    }
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+  
+  .progress-bar {
+    width: 100%;
+    height: 8px;
+    background: rgba(0, 255, 255, 0.1);
+    border: 1px solid #00ffff;
+    border-radius: 4px;
+    overflow: hidden;
+    position: relative;
+  }
+  
+  .progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #00ffff, #ff00ff);
+    transition: width 0.3s ease;
+    box-shadow: 0 0 10px #00ffff;
+  }
+  
+  .progress-text {
+    position: absolute;
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 0.75rem;
+    color: #00ffff;
+  }
+</style>
+
+<!-- ═════════════════════════════════════════════════════════════════════════
+     END OF INTERACTIVE COMPONENTS
+     ═════════════════════════════════════════════════════════════════════════ -->
