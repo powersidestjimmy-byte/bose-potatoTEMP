@@ -2,19 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Index — 1142 Labs</title>
+<meta name="description" content="1142 Labs - Scientific Fate Decoded">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" href="assets/fonts/Streamster.ttf" as="font" type="font/truetype" crossorigin>
-<link rel="preload" href="assets/global.css" as="style">
-<link rel="icon" type="image/x-icon" href="favicon.ico">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
-<link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>1142 Labs: Tomorrow's Solutions Today</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/global.css">
+<link rel="stylesheet" href="assets/css/1142-visual-enhancements.css">
 <style>
+
 /* ════════════════════════════════════════════
    1142 LABS V3 — THE VOID
    Manifesto-driven · Crystal Burst · Glitch
@@ -604,55 +602,69 @@ body::after{
   .hud-logo-name{white-space:nowrap;font-size:12px;}
   .hud-logo-sub{display:none;}
 }
+
 </style>
-<link rel="stylesheet" href="assets/global.css">
-<meta name="description" content="1142 Labs is an independent neurodivergent research foundation. Cognitive liberation through empirical research in neuroscience, pharmacology, and consciousness. Est. Dec 22, 2019.">
-<meta name="keywords" content="1142 labs, neurodivergent research, methylphenidate, pharmacology, cognitive liberation, Cole EverDark, independent research, neuroscience">
-<meta name="author" content="Cole EverDark · 1142 Labs">
-<meta name="robots" content="index, follow">
-<meta name="theme-color" content="#00F0FF">
-<link rel="canonical" href="https://1142labs.com/">
-<!-- Open Graph -->
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://1142labs.com/">
-<meta property="og:title" content="1142 Labs: Tomorrow's Solutions Today">
-<meta property="og:description" content="1142 Labs is an independent neurodivergent research foundation. Cognitive liberation through empirical research in neuroscience, pharmacology, and consciousness. Est. Dec 22, 2019.">
-<meta property="og:image" content="https://1142labs.com/assets/images/og-1142labs.png">
-<meta property="og:image:width" content="1024">
-<meta property="og:image:height" content="1024">
-<meta property="og:site_name" content="1142 Labs">
-<!-- Twitter Card -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="1142 Labs: Tomorrow's Solutions Today">
-<meta name="twitter:description" content="1142 Labs is an independent neurodivergent research foundation. Cognitive liberation through empirical research in neuroscience, pharmacology, and consciousness. Est. Dec 22, 2019.">
-<meta name="twitter:image" content="https://1142labs.com/assets/images/og-1142labs.png">
-<!-- JSON-LD Structured Data -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "1142 Labs",
-  "url": "https://1142labs.com",
-  "logo": "https://1142labs.com/assets/images/1142_logo.png",
-  "description": "Independent neurodivergent research foundation. Cognitive liberation through empirical research.",
-  "founder": {
-    "@type": "Person",
-    "name": "Cole EverDark"
-  },
-  "foundingDate": "2019-12-22",
-  "sameAs": []
-}
-</script>
-<!-- Visual Enhancements -->
-<link rel="stylesheet" href="assets/css/1142-visual-enhancements.css">
 </head>
-<body data-page="home">
+<body style="background:#0a0a0a;color:#F0F4FF;margin:0;padding:0;font-family:'Rajdhani',sans-serif;padding-top:64px;">
+
+<!-- UNIFIED NAVIGATION - Injected into all pages -->
+<div id="nav-overlay" style="position:fixed;inset:0;background:rgba(0,0,0,.7);backdrop-filter:blur(4px);z-index:998;opacity:0;pointer-events:none;transition:opacity .3s ease;"></div>
+<aside id="nav-drawer" style="position:fixed;top:0;left:-320px;width:300px;max-width:85vw;height:100vh;background:linear-gradient(180deg,#0a0a0a 0%,#0d1117 100%);border-right:1px solid rgba(0,240,255,.15);z-index:999;transition:left .35s cubic-bezier(.23,1,.32,1);overflow-y:auto;padding:24px 0;">
+  <div style="padding:0 24px 24px;border-bottom:1px solid rgba(0,240,255,.1);">
+    <div style="display:flex;align-items:center;justify-content:space-between;">
+      <a href="index.html" style="text-decoration:none;display:flex;align-items:center;gap:10px;"><span style="font-family:'Orbitron',sans-serif;font-weight:900;font-size:1.1rem;color:#00F0FF;">1142 LABS</span></a>
+      <button id="nav-close" style="background:none;border:none;color:#94A3B8;font-size:1.5rem;cursor:pointer;padding:4px;">✕</button>
+    </div>
+  </div>
+  <nav style="padding:16px 0;">
+    <div style="padding:8px 24px 4px;font-family:'Share Tech Mono',monospace;font-size:.7rem;color:#475569;text-transform:uppercase;letter-spacing:2px;">Main</div>
+    <a href="index.html" style="display:block;padding:10px 24px;color:#CBD5E1;text-decoration:none;transition:all .2s;">Home</a>
+    <a href="research.html" style="display:block;padding:10px 24px;color:#CBD5E1;text-decoration:none;transition:all .2s;">Research Hub</a>
+    <a href="chemicals.html" style="display:block;padding:10px 24px;color:#CBD5E1;text-decoration:none;transition:all .2s;">Chemicals DB</a>
+    <a href="calculators.html" style="display:block;padding:10px 24px;color:#CBD5E1;text-decoration:none;transition:all .2s;">Calculators</a>
+    <div style="padding:16px 24px 4px;font-family:'Share Tech Mono',monospace;font-size:.7rem;color:#475569;text-transform:uppercase;letter-spacing:2px;">Explore</div>
+    <a href="1142-toke-times.html" style="display:block;padding:10px 24px;color:#CBD5E1;text-decoration:none;transition:all .2s;">Toke Times</a>
+    <a href="creators.html" style="display:block;padding:10px 24px;color:#CBD5E1;text-decoration:none;transition:all .2s;">Creators</a>
+    <a href="about.html" style="display:block;padding:10px 24px;color:#CBD5E1;text-decoration:none;transition:all .2s;">The Creator</a>
+    <a href="vision.html" style="display:block;padding:10px 24px;color:#CBD5E1;text-decoration:none;transition:all .2s;">Vision</a>
+    <div style="padding:16px 24px 4px;font-family:'Share Tech Mono',monospace;font-size:.7rem;color:#475569;text-transform:uppercase;letter-spacing:2px;">Archive</div>
+    <a href="posters.html" style="display:block;padding:10px 24px;color:#CBD5E1;text-decoration:none;transition:all .2s;">Posters</a>
+    <a href="graphics.html" style="display:block;padding:10px 24px;color:#CBD5E1;text-decoration:none;transition:all .2s;">Graphics</a>
+    <a href="resources.html" style="display:block;padding:10px 24px;color:#CBD5E1;text-decoration:none;transition:all .2s;">Resources</a>
+    <a href="links.html" style="display:block;padding:10px 24px;color:#CBD5E1;text-decoration:none;transition:all .2s;">Links</a>
+  </nav>
+</aside>
+<header style="position:fixed;top:0;left:0;right:0;z-index:900;background:linear-gradient(180deg,rgba(10,10,10,.95) 0%,rgba(10,10,10,.8) 100%);backdrop-filter:blur(12px);border-bottom:1px solid rgba(0,240,255,.1);padding:0 clamp(16px,3vw,48px);height:64px;display:flex;align-items:center;justify-content:space-between;">
+  <a href="index.html" style="text-decoration:none;display:flex;align-items:center;gap:10px;"><span style="font-family:'Orbitron',sans-serif;font-weight:900;font-size:1rem;color:#00F0FF;letter-spacing:2px;">1142 LABS</span></a>
+  <nav style="display:flex;gap:0;list-style:none;">
+    <a href="index.html" style="padding:8px 12px;color:#CBD5E1;text-decoration:none;font-size:.9rem;transition:all .2s;">HOME</a>
+    <a href="research.html" style="padding:8px 12px;color:#CBD5E1;text-decoration:none;font-size:.9rem;transition:all .2s;">RESEARCH</a>
+    <a href="chemicals.html" style="padding:8px 12px;color:#CBD5E1;text-decoration:none;font-size:.9rem;transition:all .2s;">CHEMICALS</a>
+    <a href="calculators.html" style="padding:8px 12px;color:#CBD5E1;text-decoration:none;font-size:.9rem;transition:all .2s;">CALCULATORS</a>
+    <a href="1142-toke-times.html" style="padding:8px 12px;color:#CBD5E1;text-decoration:none;font-size:.9rem;transition:all .2s;">TOKE TIMES</a>
+    <a href="creators.html" style="padding:8px 12px;color:#CBD5E1;text-decoration:none;font-size:.9rem;transition:all .2s;">CREATORS</a>
+    <a href="posters.html" style="padding:8px 12px;color:#CBD5E1;text-decoration:none;font-size:.9rem;transition:all .2s;">POSTERS</a>
+    <a href="resources.html" style="padding:8px 12px;color:#CBD5E1;text-decoration:none;font-size:.9rem;transition:all .2s;">RESOURCES</a>
+  </nav>
+  <button id="nav-open" style="display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:8px;"><span style="display:block;width:24px;height:2px;background:#00F0FF;border-radius:2px;"></span><span style="display:block;width:24px;height:2px;background:#00F0FF;border-radius:2px;"></span><span style="display:block;width:18px;height:2px;background:#00F0FF;border-radius:2px;"></span></button>
+</header>
+<script>
+(function(){
+  var overlay=document.getElementById('nav-overlay'),drawer=document.getElementById('nav-drawer'),openBtn=document.getElementById('nav-open'),closeBtn=document.getElementById('nav-close');
+  function openDrawer(){drawer.style.left='0';overlay.style.opacity='1';overlay.style.pointerEvents='auto';document.body.style.overflow='hidden';}
+  function closeDrawer(){drawer.style.left='-320px';overlay.style.opacity='0';overlay.style.pointerEvents='none';document.body.style.overflow='';}
+  if(openBtn)openBtn.addEventListener('click',openDrawer);
+  if(closeBtn)closeBtn.addEventListener('click',closeDrawer);
+  if(overlay)overlay.addEventListener('click',closeDrawer);
+})();
+</script>
+
 
 <div id="cursor"></div>
 <div id="cursor-ring"></div>
 
 <!-- ══ HUD NAVIGATION ══ -->
-<div id="nav-overlay"></div>
+
 <aside id="nav-drawer">
   <div class="drawer-header">
     <a href="index.html" class="drawer-logo">
@@ -674,8 +686,8 @@ body::after{
     </div>
     <div class="drawer-section">
       <div class="drawer-section-label">Research</div>
-      <a href="research_breakthroughs.html" class="drawer-link"><span class="dl-icon">&#x2697;</span>Research &amp; Breakthroughs</a>
-      <a href="1142_chemicals.html" class="drawer-link"><span class="dl-icon">&#x2B21;</span>Chemicals</a>
+      <a href="research.html" class="drawer-link"><span class="dl-icon">&#x2697;</span>Research &amp; Breakthroughs</a>
+      <a href="chemicals.html" class="drawer-link"><span class="dl-icon">&#x2B21;</span>Chemicals</a>
       <a href="chemlog.html" class="drawer-link"><span class="dl-icon">&#x25C6;</span>Chem Log</a>
     </div>
     <div class="drawer-section">
@@ -701,10 +713,10 @@ body::after{
   </a>
   <ul class="hud-nav">
     <li class="has-mega">
-      <a href="research_breakthroughs.html" class="hud-link">Research <span class="hud-arrow">▾</span></a>
+      <a href="research.html" class="hud-link">Research <span class="hud-arrow">▾</span></a>
       <div class="mega-panel"><div class="mega-grid">
-        <a href="research_breakthroughs.html" class="mega-item"><span class="mega-icon">⚗</span><span class="mega-label">Research Hub</span><span class="mega-desc">Studies &amp; breakthroughs</span></a>
-        <a href="1142_chemicals.html" class="mega-item"><span class="mega-icon">⬡</span><span class="mega-label">Chemicals DB</span><span class="mega-desc">Full compound database</span></a>
+        <a href="research.html" class="mega-item"><span class="mega-icon">⚗</span><span class="mega-label">Research Hub</span><span class="mega-desc">Studies &amp; breakthroughs</span></a>
+        <a href="chemicals.html" class="mega-item"><span class="mega-icon">⬡</span><span class="mega-label">Chemicals DB</span><span class="mega-desc">Full compound database</span></a>
         <a href="chemlog.html" class="mega-item"><span class="mega-icon">◆</span><span class="mega-label">Chem Log</span><span class="mega-desc">Research session logs</span></a>
       </div></div>
     </li>
@@ -765,7 +777,7 @@ body::after{
     <div class="hero-tagline">// EST. DEC 22, 2019 · AN EVERDARK PRODUCTION //</div>
     <p class="hero-mission">1142 is not a choice — it is a scientific fate. A neurodivergent fortress built on empirical research, cognitive liberation, and 12-hour cycles of inevitable emergence.</p>
     <div class="hero-ctas">
-      <a href="research_breakthroughs.html" class="btn-neon">⚗ Enter The Brain →</a>
+      <a href="research.html" class="btn-neon">⚗ Enter The Brain →</a>
       <a href="calculators.html" class="btn-neon pink">⚙ The Engine →</a>
       <a href="archive.html" class="btn-neon purple">📂 The Archive →</a>
     </div>
@@ -821,7 +833,7 @@ body::after{
       <span class="feat-icon">🧠</span>
       <div class="feat-title">The Brain</div>
       <p class="feat-body">Scientific underground. Research hub for LSD-25, Methylphenidate, DMT, Psilocybin. 20+ breakthrough discoveries. Professional yet underground.</p>
-      <a href="research_breakthroughs.html" class="feat-link">Enter The Brain →</a>
+      <a href="research.html" class="feat-link">Enter The Brain →</a>
     </div>
     <div class="feat-card reveal d3">
       <div class="feat-top-line"></div>
@@ -903,7 +915,7 @@ body::after{
   <div class="section-label reveal">Navigation Grid</div>
   <h2 class="section-title reveal">Enter <span style="color:var(--pink);">The</span> Fortress</h2>
   <div class="quicklinks">
-    <a href="research_breakthroughs.html" class="ql-card reveal d1">
+    <a href="research.html" class="ql-card reveal d1">
       <span class="ql-icon">⚗️</span>
       <div class="ql-title">Chemical Index</div>
       <div class="ql-desc">LSD-25 · Methylphenidate · DMT · Psilocybin · Full substance database with mechanisms and profiles.</div>
@@ -933,7 +945,7 @@ body::after{
       <div class="ql-desc">The full 1142 philosophy. Cognitive Liberation. Neurodivergent empowerment. Personal trauma as digital architecture.</div>
       <div class="ql-arrow">→ THE ARCHIVE</div>
     </a>
-    <a href="research_breakthroughs.html" class="ql-card reveal d3">
+    <a href="research.html" class="ql-card reveal d3">
       <span class="ql-icon">💡</span>
       <div class="ql-title">Breakthroughs</div>
       <div class="ql-desc">20+ documented discoveries. The Methylphenidate Series. Consciousness Studies. The complete breakthrough archive.</div>
@@ -977,7 +989,7 @@ body::after{
     <p style="font-family:'Share Tech Mono',monospace;font-size:11px;letter-spacing:.3em;color:var(--gray);text-transform:uppercase;margin-bottom:20px;">
       1142LABS.COM · TOMORROW'S SOLUTIONS TODAY
     </p>
-    <a href="research_breakthroughs.html" class="btn-neon">Enter The Lab →</a>
+    <a href="research.html" class="btn-neon">Enter The Lab →</a>
   </div>
 </section>
 
@@ -1025,8 +1037,8 @@ body::after{
     <div class="footer-col">
       <h4 class="footer-col-title">Research</h4>
       <ul>
-        <li><a href="research_breakthroughs.html">Research Hub</a></li>
-        <li><a href="1142_chemicals.html">Chemicals DB</a></li>
+        <li><a href="research.html">Research Hub</a></li>
+        <li><a href="chemicals.html">Chemicals DB</a></li>
         <li><a href="chemlog.html">Chem Log</a></li>
       </ul>
     </div>
@@ -1110,6 +1122,45 @@ body::after{
 
 <script src="assets/fx.js" defer></script>
 <!-- Visual Interactions -->
+<script src="assets/js/1142-visual-interactions.js" defer></script>
+
+<!-- UNIFIED FOOTER - Injected into all pages -->
+<footer style="background:linear-gradient(180deg,#0a0a0a 0%,#050508 100%);border-top:1px solid rgba(0,240,255,.1);padding:60px clamp(16px,5vw,80px) 30px;margin-top:80px;">
+  <div style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:40px;margin-bottom:40px;">
+    <div>
+      <div style="font-family:'Orbitron',sans-serif;font-weight:900;font-size:1rem;color:#00F0FF;margin-bottom:16px;">1142 LABS</div>
+      <p style="font-family:'Rajdhani',sans-serif;color:#64748B;font-size:.9rem;line-height:1.6;margin:0;">Scientific Fate Decoded.<br>An EverDark Production.<br>Est. Dec 22, 2019.</p>
+    </div>
+    <div>
+      <h4 style="font-family:'Orbitron',sans-serif;font-size:.75rem;color:#00F0FF;text-transform:uppercase;letter-spacing:2px;margin:0 0 16px;">Research</h4>
+      <a href="research.html" style="display:block;font-family:'Rajdhani',sans-serif;color:#94A3B8;text-decoration:none;padding:4px 0;font-size:.9rem;">Research Hub</a>
+      <a href="chemicals.html" style="display:block;font-family:'Rajdhani',sans-serif;color:#94A3B8;text-decoration:none;padding:4px 0;font-size:.9rem;">Chemicals DB</a>
+      <a href="calculators.html" style="display:block;font-family:'Rajdhani',sans-serif;color:#94A3B8;text-decoration:none;padding:4px 0;font-size:.9rem;">Calculators</a>
+      <a href="1142-toke-times.html" style="display:block;font-family:'Rajdhani',sans-serif;color:#94A3B8;text-decoration:none;padding:4px 0;font-size:.9rem;">Toke Times</a>
+    </div>
+    <div>
+      <h4 style="font-family:'Orbitron',sans-serif;font-size:.75rem;color:#00F0FF;text-transform:uppercase;letter-spacing:2px;margin:0 0 16px;">Explore</h4>
+      <a href="about.html" style="display:block;font-family:'Rajdhani',sans-serif;color:#94A3B8;text-decoration:none;padding:4px 0;font-size:.9rem;">The Creator</a>
+      <a href="creators.html" style="display:block;font-family:'Rajdhani',sans-serif;color:#94A3B8;text-decoration:none;padding:4px 0;font-size:.9rem;">Creators</a>
+      <a href="vision.html" style="display:block;font-family:'Rajdhani',sans-serif;color:#94A3B8;text-decoration:none;padding:4px 0;font-size:.9rem;">Vision</a>
+      <a href="st-jimmy.html" style="display:block;font-family:'Rajdhani',sans-serif;color:#94A3B8;text-decoration:none;padding:4px 0;font-size:.9rem;">St. Jimmy</a>
+    </div>
+    <div>
+      <h4 style="font-family:'Orbitron',sans-serif;font-size:.75rem;color:#00F0FF;text-transform:uppercase;letter-spacing:2px;margin:0 0 16px;">Archive</h4>
+      <a href="posters.html" style="display:block;font-family:'Rajdhani',sans-serif;color:#94A3B8;text-decoration:none;padding:4px 0;font-size:.9rem;">Posters</a>
+      <a href="graphics.html" style="display:block;font-family:'Rajdhani',sans-serif;color:#94A3B8;text-decoration:none;padding:4px 0;font-size:.9rem;">Graphics</a>
+      <a href="resources.html" style="display:block;font-family:'Rajdhani',sans-serif;color:#94A3B8;text-decoration:none;padding:4px 0;font-size:.9rem;">Resources</a>
+      <a href="links.html" style="display:block;font-family:'Rajdhani',sans-serif;color:#94A3B8;text-decoration:none;padding:4px 0;font-size:.9rem;">Links</a>
+      <a href="memorial.html" style="display:block;font-family:'Rajdhani',sans-serif;color:#94A3B8;text-decoration:none;padding:4px 0;font-size:.9rem;">Memorial</a>
+    </div>
+  </div>
+  <div style="border-top:1px solid rgba(0,240,255,.08);padding-top:20px;">
+    <p style="font-family:'Share Tech Mono',monospace;color:#334155;font-size:.75rem;margin:0;">© 2024 1142 Labs. In loving memory of Katrina Jade Mutch Hasler ♥</p>
+  </div>
+</footer>
+
+
+<script src="assets/fx.js" defer></script>
 <script src="assets/js/1142-visual-interactions.js" defer></script>
 </body>
 </html>

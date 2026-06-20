@@ -225,6 +225,31 @@
       "source": "/the-archive",
       "destination": "/archive",
       "permanent": true
+    },
+    {
+      "source": "/research-breakthroughs",
+      "destination": "/research",
+      "statusCode": 301
+    },
+    {
+      "source": "/research_breakthroughs",
+      "destination": "/research",
+      "statusCode": 301
+    },
+    {
+      "source": "/1142-chemicals",
+      "destination": "/chemicals",
+      "statusCode": 301
+    },
+    {
+      "source": "/1142_chemicals",
+      "destination": "/chemicals",
+      "statusCode": 301
+    },
+    {
+      "source": "/calculator",
+      "destination": "/calculators",
+      "statusCode": 301
     }
   ]
 }

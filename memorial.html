@@ -1,20 +1,18 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Memorial | 1142 LABS</title>
-    <meta name="description" content="In memory of those lost to the struggles we research. A space for reflection and remembrance.">
-    
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-    
-    <!-- Stylesheets -->
-    <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="stylesheet" href="assets/css/3d-effects.css">
-    <link rel="stylesheet" href="assets/css/3d-glasses-glitch.css">
-    
-    <style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Memorial — 1142 Labs</title>
+<meta name="description" content="1142 Labs - Scientific Fate Decoded">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/global.css">
+<link rel="stylesheet" href="assets/css/1142-visual-enhancements.css">
+<style>
+
         body {
             background: #0F172A;
             color: #E2E8F0;
@@ -234,11 +232,65 @@
             color: #00FFFF;
             text-shadow: 0 0 8px rgba(0, 255, 255, 0.6);
         }
-    </style>
+    
+</style>
 </head>
-<body data-page="memorial">
+<body style="background:#0a0a0a;color:#F0F4FF;margin:0;padding:0;font-family:'Rajdhani',sans-serif;padding-top:64px;">
 
-    <!-- Navigation - Option A Design -->
+<!-- UNIFIED NAVIGATION - Injected into all pages -->
+<div id="nav-overlay" style="position:fixed;inset:0;background:rgba(0,0,0,.7);backdrop-filter:blur(4px);z-index:998;opacity:0;pointer-events:none;transition:opacity .3s ease;"></div>
+<aside id="nav-drawer" style="position:fixed;top:0;left:-320px;width:300px;max-width:85vw;height:100vh;background:linear-gradient(180deg,#0a0a0a 0%,#0d1117 100%);border-right:1px solid rgba(0,240,255,.15);z-index:999;transition:left .35s cubic-bezier(.23,1,.32,1);overflow-y:auto;padding:24px 0;">
+  <div style="padding:0 24px 24px;border-bottom:1px solid rgba(0,240,255,.1);">
+    <div style="display:flex;align-items:center;justify-content:space-between;">
+      <a href="index.html" style="text-decoration:none;display:flex;align-items:center;gap:10px;"><span style="font-family:'Orbitron',sans-serif;font-weight:900;font-size:1.1rem;color:#00F0FF;">1142 LABS</span></a>
+      <button id="nav-close" style="background:none;border:none;color:#94A3B8;font-size:1.5rem;cursor:pointer;padding:4px;">✕</button>
+    </div>
+  </div>
+  <nav style="padding:16px 0;">
+    <div style="padding:8px 24px 4px;font-family:'Share Tech Mono',monospace;font-size:.7rem;color:#475569;text-transform:uppercase;letter-spacing:2px;">Main</div>
+    <a href="index.html" style="display:block;padding:10px 24px;color:#CBD5E1;text-decoration:none;transition:all .2s;">Home</a>
+    <a href="research.html" style="display:block;padding:10px 24px;color:#CBD5E1;text-decoration:none;transition:all .2s;">Research Hub</a>
+    <a href="chemicals.html" style="display:block;padding:10px 24px;color:#CBD5E1;text-decoration:none;transition:all .2s;">Chemicals DB</a>
+    <a href="calculators.html" style="display:block;padding:10px 24px;color:#CBD5E1;text-decoration:none;transition:all .2s;">Calculators</a>
+    <div style="padding:16px 24px 4px;font-family:'Share Tech Mono',monospace;font-size:.7rem;color:#475569;text-transform:uppercase;letter-spacing:2px;">Explore</div>
+    <a href="1142-toke-times.html" style="display:block;padding:10px 24px;color:#CBD5E1;text-decoration:none;transition:all .2s;">Toke Times</a>
+    <a href="creators.html" style="display:block;padding:10px 24px;color:#CBD5E1;text-decoration:none;transition:all .2s;">Creators</a>
+    <a href="about.html" style="display:block;padding:10px 24px;color:#CBD5E1;text-decoration:none;transition:all .2s;">The Creator</a>
+    <a href="vision.html" style="display:block;padding:10px 24px;color:#CBD5E1;text-decoration:none;transition:all .2s;">Vision</a>
+    <div style="padding:16px 24px 4px;font-family:'Share Tech Mono',monospace;font-size:.7rem;color:#475569;text-transform:uppercase;letter-spacing:2px;">Archive</div>
+    <a href="posters.html" style="display:block;padding:10px 24px;color:#CBD5E1;text-decoration:none;transition:all .2s;">Posters</a>
+    <a href="graphics.html" style="display:block;padding:10px 24px;color:#CBD5E1;text-decoration:none;transition:all .2s;">Graphics</a>
+    <a href="resources.html" style="display:block;padding:10px 24px;color:#CBD5E1;text-decoration:none;transition:all .2s;">Resources</a>
+    <a href="links.html" style="display:block;padding:10px 24px;color:#CBD5E1;text-decoration:none;transition:all .2s;">Links</a>
+  </nav>
+</aside>
+<header style="position:fixed;top:0;left:0;right:0;z-index:900;background:linear-gradient(180deg,rgba(10,10,10,.95) 0%,rgba(10,10,10,.8) 100%);backdrop-filter:blur(12px);border-bottom:1px solid rgba(0,240,255,.1);padding:0 clamp(16px,3vw,48px);height:64px;display:flex;align-items:center;justify-content:space-between;">
+  <a href="index.html" style="text-decoration:none;display:flex;align-items:center;gap:10px;"><span style="font-family:'Orbitron',sans-serif;font-weight:900;font-size:1rem;color:#00F0FF;letter-spacing:2px;">1142 LABS</span></a>
+  <nav style="display:flex;gap:0;list-style:none;">
+    <a href="index.html" style="padding:8px 12px;color:#CBD5E1;text-decoration:none;font-size:.9rem;transition:all .2s;">HOME</a>
+    <a href="research.html" style="padding:8px 12px;color:#CBD5E1;text-decoration:none;font-size:.9rem;transition:all .2s;">RESEARCH</a>
+    <a href="chemicals.html" style="padding:8px 12px;color:#CBD5E1;text-decoration:none;font-size:.9rem;transition:all .2s;">CHEMICALS</a>
+    <a href="calculators.html" style="padding:8px 12px;color:#CBD5E1;text-decoration:none;font-size:.9rem;transition:all .2s;">CALCULATORS</a>
+    <a href="1142-toke-times.html" style="padding:8px 12px;color:#CBD5E1;text-decoration:none;font-size:.9rem;transition:all .2s;">TOKE TIMES</a>
+    <a href="creators.html" style="padding:8px 12px;color:#CBD5E1;text-decoration:none;font-size:.9rem;transition:all .2s;">CREATORS</a>
+    <a href="posters.html" style="padding:8px 12px;color:#CBD5E1;text-decoration:none;font-size:.9rem;transition:all .2s;">POSTERS</a>
+    <a href="resources.html" style="padding:8px 12px;color:#CBD5E1;text-decoration:none;font-size:.9rem;transition:all .2s;">RESOURCES</a>
+  </nav>
+  <button id="nav-open" style="display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:8px;"><span style="display:block;width:24px;height:2px;background:#00F0FF;border-radius:2px;"></span><span style="display:block;width:24px;height:2px;background:#00F0FF;border-radius:2px;"></span><span style="display:block;width:18px;height:2px;background:#00F0FF;border-radius:2px;"></span></button>
+</header>
+<script>
+(function(){
+  var overlay=document.getElementById('nav-overlay'),drawer=document.getElementById('nav-drawer'),openBtn=document.getElementById('nav-open'),closeBtn=document.getElementById('nav-close');
+  function openDrawer(){drawer.style.left='0';overlay.style.opacity='1';overlay.style.pointerEvents='auto';document.body.style.overflow='hidden';}
+  function closeDrawer(){drawer.style.left='-320px';overlay.style.opacity='0';overlay.style.pointerEvents='none';document.body.style.overflow='';}
+  if(openBtn)openBtn.addEventListener('click',openDrawer);
+  if(closeBtn)closeBtn.addEventListener('click',closeDrawer);
+  if(overlay)overlay.addEventListener('click',closeDrawer);
+})();
+</script>
+
+
+<!-- Navigation - Option A Design -->
 <nav style="position: sticky; top: 0; z-index: 1000; background: rgba(15, 23, 42, 0.95); backdrop-filter: blur(10px); border-bottom: 2px solid #00FFFF; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);">
     <div style="max-width: 1600px; margin: 0 auto; padding: 20px 40px;">
         <!-- Logo and Main Title -->
@@ -254,14 +306,14 @@
         <div style="display: flex; gap: 40px; align-items: center; flex-wrap: wrap; border-bottom: 1px solid rgba(0, 255, 255, 0.2); padding-bottom: 15px;">
             <a href="index.html" class="nav-link" data-page="home" style="font-family: 'Orbitron', sans-serif; color: #94A3B8; text-decoration: none; font-weight: 600; font-size: 1rem; text-transform: uppercase; letter-spacing: 2px; transition: all 0.3s ease; position: relative; padding-bottom: 5px;">HOME</a>
             <a href="about.html" class="nav-link" data-page="about" style="font-family: 'Orbitron', sans-serif; color: #94A3B8; text-decoration: none; font-weight: 600; font-size: 1rem; text-transform: uppercase; letter-spacing: 2px; transition: all 0.3s ease; position: relative; padding-bottom: 5px;">ABOUT</a>
-            <a href="breakthroughs.html" class="nav-link" data-page="research" style="font-family: 'Orbitron', sans-serif; color: #94A3B8; text-decoration: none; font-weight: 600; font-size: 1rem; text-transform: uppercase; letter-spacing: 2px; transition: all 0.3s ease; position: relative; padding-bottom: 5px;">RESEARCH</a>
+            <a href="research.html" class="nav-link" data-page="research" style="font-family: 'Orbitron', sans-serif; color: #94A3B8; text-decoration: none; font-weight: 600; font-size: 1rem; text-transform: uppercase; letter-spacing: 2px; transition: all 0.3s ease; position: relative; padding-bottom: 5px;">RESEARCH</a>
             <a href="vision.html" class="nav-link" data-page="creators" style="font-family: 'Orbitron', sans-serif; color: #94A3B8; text-decoration: none; font-weight: 600; font-size: 1rem; text-transform: uppercase; letter-spacing: 2px; transition: all 0.3s ease; position: relative; padding-bottom: 5px;">CREATORS</a>
         </div>
         
         <!-- Secondary Navigation -->
         <div style="display: flex; gap: 30px; align-items: center; flex-wrap: wrap; margin-top: 15px;">
             <a href="resources.html" class="nav-link-secondary" style="font-family: 'Orbitron', sans-serif; color: #64748B; text-decoration: none; font-weight: 500; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; transition: all 0.3s ease;">RESOURCES</a>
-            <a href="calculator.html" class="nav-link-secondary" style="font-family: 'Orbitron', sans-serif; color: #64748B; text-decoration: none; font-weight: 500; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; transition: all 0.3s ease;">CALCULATOR</a>
+            <a href="calculators.html" class="nav-link-secondary" style="font-family: 'Orbitron', sans-serif; color: #64748B; text-decoration: none; font-weight: 500; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; transition: all 0.3s ease;">CALCULATOR</a>
             <a href="posters.html" class="nav-link-secondary" style="font-family: 'Orbitron', sans-serif; color: #64748B; text-decoration: none; font-weight: 500; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; transition: all 0.3s ease;">POSTERS</a>
             <a href="links.html" class="nav-link-secondary" style="font-family: 'Orbitron', sans-serif; color: #64748B; text-decoration: none; font-weight: 500; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; transition: all 0.3s ease;">LINKS</a>
             <a href="st-jimmy.html" class="nav-link-secondary" style="font-family: 'Orbitron', sans-serif; color: #64748B; text-decoration: none; font-weight: 500; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; transition: all 0.3s ease;">ST. JIMMY</a>
@@ -356,14 +408,14 @@
                 <h4>Resources</h4>
                 <ul>
                     <li><a href="resources.html">Resources</a></li>
-                    <li><a href="calculator.html">Calculator</a></li>
+                    <li><a href="calculators.html">Calculator</a></li>
                     <li><a href="posters.html">Posters</a></li>
                 </ul>
             </div>
             <div class="footer-column">
                 <h4>Research</h4>
                 <ul>
-                    <li><a href="breakthroughs.html">Breakthroughs</a></li>
+                    <li><a href="research.html">Breakthroughs</a></li>
                     <li><a href="vision.html">Vision</a></li>
                     <li><a href="graphics.html">Graphics</a></li>
                 </ul>
@@ -375,5 +427,43 @@
         </div>
     </footer>
 
+<!-- UNIFIED FOOTER - Injected into all pages -->
+<footer style="background:linear-gradient(180deg,#0a0a0a 0%,#050508 100%);border-top:1px solid rgba(0,240,255,.1);padding:60px clamp(16px,5vw,80px) 30px;margin-top:80px;">
+  <div style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:40px;margin-bottom:40px;">
+    <div>
+      <div style="font-family:'Orbitron',sans-serif;font-weight:900;font-size:1rem;color:#00F0FF;margin-bottom:16px;">1142 LABS</div>
+      <p style="font-family:'Rajdhani',sans-serif;color:#64748B;font-size:.9rem;line-height:1.6;margin:0;">Scientific Fate Decoded.<br>An EverDark Production.<br>Est. Dec 22, 2019.</p>
+    </div>
+    <div>
+      <h4 style="font-family:'Orbitron',sans-serif;font-size:.75rem;color:#00F0FF;text-transform:uppercase;letter-spacing:2px;margin:0 0 16px;">Research</h4>
+      <a href="research.html" style="display:block;font-family:'Rajdhani',sans-serif;color:#94A3B8;text-decoration:none;padding:4px 0;font-size:.9rem;">Research Hub</a>
+      <a href="chemicals.html" style="display:block;font-family:'Rajdhani',sans-serif;color:#94A3B8;text-decoration:none;padding:4px 0;font-size:.9rem;">Chemicals DB</a>
+      <a href="calculators.html" style="display:block;font-family:'Rajdhani',sans-serif;color:#94A3B8;text-decoration:none;padding:4px 0;font-size:.9rem;">Calculators</a>
+      <a href="1142-toke-times.html" style="display:block;font-family:'Rajdhani',sans-serif;color:#94A3B8;text-decoration:none;padding:4px 0;font-size:.9rem;">Toke Times</a>
+    </div>
+    <div>
+      <h4 style="font-family:'Orbitron',sans-serif;font-size:.75rem;color:#00F0FF;text-transform:uppercase;letter-spacing:2px;margin:0 0 16px;">Explore</h4>
+      <a href="about.html" style="display:block;font-family:'Rajdhani',sans-serif;color:#94A3B8;text-decoration:none;padding:4px 0;font-size:.9rem;">The Creator</a>
+      <a href="creators.html" style="display:block;font-family:'Rajdhani',sans-serif;color:#94A3B8;text-decoration:none;padding:4px 0;font-size:.9rem;">Creators</a>
+      <a href="vision.html" style="display:block;font-family:'Rajdhani',sans-serif;color:#94A3B8;text-decoration:none;padding:4px 0;font-size:.9rem;">Vision</a>
+      <a href="st-jimmy.html" style="display:block;font-family:'Rajdhani',sans-serif;color:#94A3B8;text-decoration:none;padding:4px 0;font-size:.9rem;">St. Jimmy</a>
+    </div>
+    <div>
+      <h4 style="font-family:'Orbitron',sans-serif;font-size:.75rem;color:#00F0FF;text-transform:uppercase;letter-spacing:2px;margin:0 0 16px;">Archive</h4>
+      <a href="posters.html" style="display:block;font-family:'Rajdhani',sans-serif;color:#94A3B8;text-decoration:none;padding:4px 0;font-size:.9rem;">Posters</a>
+      <a href="graphics.html" style="display:block;font-family:'Rajdhani',sans-serif;color:#94A3B8;text-decoration:none;padding:4px 0;font-size:.9rem;">Graphics</a>
+      <a href="resources.html" style="display:block;font-family:'Rajdhani',sans-serif;color:#94A3B8;text-decoration:none;padding:4px 0;font-size:.9rem;">Resources</a>
+      <a href="links.html" style="display:block;font-family:'Rajdhani',sans-serif;color:#94A3B8;text-decoration:none;padding:4px 0;font-size:.9rem;">Links</a>
+      <a href="memorial.html" style="display:block;font-family:'Rajdhani',sans-serif;color:#94A3B8;text-decoration:none;padding:4px 0;font-size:.9rem;">Memorial</a>
+    </div>
+  </div>
+  <div style="border-top:1px solid rgba(0,240,255,.08);padding-top:20px;">
+    <p style="font-family:'Share Tech Mono',monospace;color:#334155;font-size:.75rem;margin:0;">© 2024 1142 Labs. In loving memory of Katrina Jade Mutch Hasler ♥</p>
+  </div>
+</footer>
+
+
+<script src="assets/fx.js" defer></script>
+<script src="assets/js/1142-visual-interactions.js" defer></script>
 </body>
 </html>
